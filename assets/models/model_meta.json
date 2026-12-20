@@ -1,0 +1,71 @@
+{
+  "model_id": "ixrbhii/citrus-disease-convnext",
+  "architecture": "convnext_small",
+  "format": "onnx_fp16",
+  "model_asset": "assets/models/citrus_disease_convnext.onnx",
+  "file_size_mb": 94.53,
+  "input_name": "input",
+  "output_name": "logits",
+  "input_size": 224,
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "confidence_threshold": 0.45,
+  "labels": [
+    "Bacterial Blight",
+    "Black Spot",
+    "Canker",
+    "Dry Leaf",
+    "Healthy",
+    "Leaf Curl Virus",
+    "Sooty Mould",
+    "Spider Mites"
+  ],
+  "label_descriptions": {
+    "Bacterial Blight": "Bacterial_blight",
+    "Black Spot": "Black_spot",
+    "Canker": "Canker",
+    "Dry Leaf": "Dry_leaf",
+    "Healthy": "Healthy",
+    "Leaf Curl Virus": "Leaf_curl_virus",
+    "Sooty Mould": "Sooty_mould",
+    "Spider Mites": "Spider_mites"
+  },
+  "license": "CC-BY-4.0",
+  "credit": "Multi-crop disease models, IXR (agritechixr) & LeafNet",
+  "parity_check": {
+    "max_logit_diff": 0.00198,
+    "max_prob_diff": 0.000337,
+    "top1_match": "4/4"
+  },
+  "variants_evaluated": {
+    "fp32": {
+      "size_mb": 188.82,
+      "avg_ms": 105.1,
+      "max_logit_diff": 1e-06,
+      "max_prob_diff": 0.0,
+      "top1_match": "4/4"
+    },
+    "fp16": {
+      "size_mb": 94.53,
+      "avg_ms": 131.0,
+      "max_logit_diff": 0.00198,
+      "max_prob_diff": 0.000337,
+      "top1_match": "4/4"
+    },
+    "int8": {
+      "size_mb": 47.9,
+      "avg_ms": 273.4,
+      "max_logit_diff": 0.221321,
+      "max_prob_diff": 0.038834,
+      "top1_match": "4/4"
+    }
+  }
+}

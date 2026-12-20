@@ -1,0 +1,298 @@
+[
+  {
+    "label": "Bacterial Blight",
+    "dataset_key": "Bacterial_blight",
+    "name_id": "Hawar Bakteri",
+    "scientific_name": "Xanthomonas / Pseudomonas spp. (bakteri patogen daun)",
+    "is_healthy": false,
+    "severity": "high",
+    "severity_label": "Tinggi",
+    "accent_hex": "#B71C1C",
+    "bg_hex": "#FFEBEE",
+    "summary": "Infeksi bakteri yang menyebabkan bercak basah bertepi kuning hingga mengering coklat kehitaman pada daun dan pucuk muda.",
+    "symptoms": [
+      "Muncul bercak tampak basah (water-soaked) pada daun muda atau tepi daun.",
+      "Bercak cepat melebar berubah menjadi coklat hingga kehitaman dan mengering.",
+      "Terkadang disertai lingkaran klorosis kuning di sekitar area yang terinfeksi.",
+      "Pucuk muda dapat layu, melengkung, atau gugur lebih awal saat kelembapan tinggi."
+    ],
+    "causes": [
+      "Bakteri masuk melalui luka akibat angin kencang, serangga, atau alat pangkas yang tidak steril.",
+      "Curah hujan tinggi, percikan air irigasi, dan embun pagi berkepanjangan mempercepat penyebaran.",
+      "Jarak tanam terlalu rapat sehingga sirkulasi udara di tajuk kurang baik."
+    ],
+    "organic_treatment": [
+      "Pangkas dan musnahkan (bakar atau kubur jauh) daun serta ranting yang menunjukkan gejala parah.",
+      "Sterilkan gunting pangkas menggunakan alkohol 70% atau larutan pemutih encer setiap berpindah pohon.",
+      "Atur penyiraman di area perakaran (hindari membasahi daun langsung pada sore/malam hari).",
+      "Semprotkan larutan bakterisida nabati atau agen hayati seperti Bacillus subtilis / Pseudomonas fluorescens sesuai dosis label."
+    ],
+    "chemical_treatment": [
+      "Aplikasikan bakterisida berbahan aktif tembaga hidroksida atau tembaga oksiklorida sesuai dosis anjuran pada label.",
+      "Pada serangan berat, konsultasikan dengan penyuluh pertanian (PPL) setempat sebelum menggunakan bakterisida sistemik."
+    ],
+    "prevention": [
+      "Gunakan bibit jeruk sehat dan bebas penyakit.",
+      "Lakukan pemangkasan bentuk agar cahaya matahari masuk dan kelembapan tajuk menurun.",
+      "Hindari pemupukan nitrogen berlebih yang memicu tunas terlalu lunak dan rentan infeksi."
+    ]
+  },
+  {
+    "label": "Black Spot",
+    "dataset_key": "Black_spot",
+    "name_id": "Bercak Hitam",
+    "scientific_name": "Phyllosticta citricarpa (syn. Guignardia citricarpa)",
+    "is_healthy": false,
+    "severity": "high",
+    "severity_label": "Tinggi",
+    "accent_hex": "#4A148C",
+    "bg_hex": "#F3E5F5",
+    "summary": "Penyakit jamur yang menimbulkan bercak gelap dengan tepi tegas pada daun dan berpotensi menurunkan mutu buah jeruk.",
+    "symptoms": [
+      "Bercak bulat hingga tidak beraturan berwarna coklat tua atau hitam dengan pinggiran jelas.",
+      "Bagian tengah bercak bisa tampak pucat atau keabuan dengan titik-titik hitam halus (piknidia).",
+      "Daun yang terserang parah menguning dan gugur sebelum waktunya.",
+      "Pada buah dapat menimbulkan bercak keras kehitaman yang menurunkan nilai jual."
+    ],
+    "causes": [
+      "Infeksi jamur patogen yang sporanya terbawa percikan hujan dan angin dari serasah daun jatuh.",
+      "Suhu hangat dan kondisi kebun lembap memicu perkecambahan spora jamur.",
+      "Penumpukan daun gugur yang terinfeksi di bawah tajuk pohon."
+    ],
+    "organic_treatment": [
+      "Bersihkan dan kumpulkan daun serta buah yang gugur di bawah pohon untuk memutus siklus spora.",
+      "Berikan mulsa organik bersih atau kompos matang di atas tanah untuk menutup spora dari percikan air hujan.",
+      "Gunakan agens hayati Trichoderma spp. untuk menekan sumber inokulum jamur di tanah.",
+      "Perbaiki drainase dan pemangkasan agar tajuk cepat kering setelah hujan."
+    ],
+    "chemical_treatment": [
+      "Semprotkan fungisida protektan berbahan aktif tembaga (copper oxychloride/hydroxide) atau mankozeb secara berkala sesuai anjuran label saat musim hujan.",
+      "Rotasi bahan aktif fungisida (misalnya strobilurin dengan fungisida kontak) untuk mencegah resistensi jamur."
+    ],
+    "prevention": [
+      "Jaga sanitasi kebun dengan rutin membuang serasah daun terinfeksi.",
+      "Lakukan pemupukan berimbang (khususnya kalsium dan kalium) untuk memperkuat jaringan daun.",
+      "Pastikan jarak tanam ideal agar sirkulasi udara antar pohon lancar."
+    ]
+  },
+  {
+    "label": "Canker",
+    "dataset_key": "Canker",
+    "name_id": "Kanker Jeruk",
+    "scientific_name": "Xanthomonas citri subsp. citri",
+    "is_healthy": false,
+    "severity": "high",
+    "severity_label": "Sangat Tinggi",
+    "accent_hex": "#C62828",
+    "bg_hex": "#FFEBEE",
+    "summary": "Penyakit bakteri menular yang ditandai bercak menonjol seperti kutil/gabus berwarna coklat dengan lingkaran kuning terang.",
+    "symptoms": [
+      "Bercak menonjol (lesi berkutil/bergabus) yang terasa kasar saat diraba di kedua sisi daun.",
+      "Bagian tepi bercak dikelilingi lingkaran kuning terang (yellow halo) yang khas.",
+      "Seiring waktu pusat bercak cekung, pecah, berwarna coklat kehitaman.",
+      "Daun mudah gugur, ranting mengering, dan buah menjadi berkerak serta rentan rontok."
+    ],
+    "causes": [
+      "Bakteri Xanthomonas citri menyebar sangat cepat melalui percikan hujan disertai angin kencang.",
+      "Luka bekas serangan hama penggorok daun (Phyllocnistis citrella) menjadi pintu masuk utama bakteri.",
+      "Penggunaan alat pangkas dan bibit yang sudah terkontaminasi."
+    ],
+    "organic_treatment": [
+      "Pangkas daun, ranting, dan buah bergejala lalu bakar atau kubur dalam agar tidak menular ke pohon sehat.",
+      "Desinfeksi seluruh alat pertanian sebelum dan sesudah memangkas.",
+      "Kendalikan hama penggorok daun (leaf miner) secara terpadu agar daun tidak berlubang/terluka.",
+      "Pasang tanaman pemecah angin (windbreak) di sekeliling kebun untuk mengurangi percikan angin hujan."
+    ],
+    "chemical_treatment": [
+      "Semprotkan bakterisida berbahan aktif tembaga (tembaga hidroksida/oksiklorida) secara preventif pada tunas muda saat musim hujan sesuai dosis label.",
+      "Konsultasikan dengan dinas/penyuluh pertanian setempat bila ditemukan wabah meluas karena kanker jeruk termasuk penyakit karantina di beberapa wilayah."
+    ],
+    "prevention": [
+      "Selalu gunakan bibit bersertifikat bebas penyakit kanker jeruk.",
+      "Hindari bekerja atau memangkas di kebun saat daun masih basah karena hujan atau embun.",
+      "Lakukan monitoring rutin tunas muda setelah hujan deras."
+    ]
+  },
+  {
+    "label": "Dry Leaf",
+    "dataset_key": "Dry_leaf",
+    "name_id": "Daun Kering",
+    "scientific_name": "Stres fisiologis / kekurangan air / gangguan perakaran",
+    "is_healthy": false,
+    "severity": "medium",
+    "severity_label": "Sedang",
+    "accent_hex": "#BF360C",
+    "bg_hex": "#FBE9E7",
+    "summary": "Kondisi daun mengering, kaku, rapuh, atau coklat dari ujung/tepi yang umumnya dipicu stres air, panas berlebih, atau gangguan akar.",
+    "symptoms": [
+      "Tepi atau ujung daun mengering berwarna coklat pucat hingga kecokelatan.",
+      "Helai daun menggulung ke dalam, kaku, dan terasa rapuh saat diremas.",
+      "Warna daun memudar atau menguning sebelum akhirnya rontok.",
+      "Dapat terjadi merata di seluruh tajuk (kekeringan) atau hanya pada satu cabang (gangguan pembuluh/akar)."
+    ],
+    "causes": [
+      "Kekurangan air berkepanjangan saat musim kemarau atau irigasi tidak merata.",
+      "Kelebihan pupuk kimia/garam tanah yang membakar akar (fertilizer burn).",
+      "Busuk akar akibat genangan air atau drainase buruk.",
+      "Paparan panas matahari ekstrem atau angin kering."
+    ],
+    "organic_treatment": [
+      "Periksa kelembapan tanah sedalam 15–20 cm; lakukan penyiraman teratur secukupnya (tidak menggenang).",
+      "Tambahkan mulsa organik (jerami atau daun kering bersih) di sekitar perakaran untuk menjaga kelembapan tanah.",
+      "Perbaiki saluran drainase bila tanah terlalu basah atau tergenang.",
+      "Pangkas daun dan ranting yang sudah benar-benar mati agar energi pohon fokus pada tunas baru."
+    ],
+    "chemical_treatment": [
+      "Hentikan sementara pemupukan kimia dosis tinggi jika diduga terjadi kelebihan garam tanah; bilas tanah dengan air bersih secukupnya.",
+      "Berikan pupuk daun mikro seimbang setelah pohon mulai pulih dan bertunas."
+    ],
+    "prevention": [
+      "Jadwalkan penyiraman konsisten, terutama saat fase pembungaan dan pembentukan buah.",
+      "Aplikasikan pupuk sesuai dosis anjuran secara bertahap (tidak sekaligus).",
+      "Jaga struktur tanah dengan rutin menambahkan kompos organik."
+    ]
+  },
+  {
+    "label": "Healthy",
+    "dataset_key": "Healthy",
+    "name_id": "Daun Sehat",
+    "scientific_name": "Citrus spp. (kondisi normal)",
+    "is_healthy": true,
+    "severity": "none",
+    "severity_label": "Sehat",
+    "accent_hex": "#1B5E20",
+    "bg_hex": "#E8F5E9",
+    "summary": "Daun jeruk tampak sehat dengan warna hijau merata, permukaan licin bersih, tanpa bercak, keriting, atau tanda serangan hama.",
+    "symptoms": [
+      "Warna hijau segar dan merata di seluruh permukaan daun.",
+      "Tidak ditemukan bercak coklat/hitam, lingkaran kuning, atau lapisan jelaga.",
+      "Tekstur daun lentur, segar, dan tidak menggulung atau kering di bagian tepi."
+    ],
+    "causes": [
+      "Nutrisi, penyiraman, pencahayaan matahari, dan sanitasi kebun terjaga dengan baik."
+    ],
+    "organic_treatment": [
+      "Tidak diperlukan pengobatan. Pertahankan perawatan rutin yang sudah berjalan.",
+      "Lanjutkan pemberian kompos atau pupuk organik secara berkala."
+    ],
+    "chemical_treatment": [
+      "Tidak diperlukan pestisida atau fungisida. Hindari penyemprotan preventif berlebihan agar musuh alami hama tetap terjaga."
+    ],
+    "prevention": [
+      "Lakukan pemantauan rutin seminggu sekali pada tunas muda dan bagian bawah daun.",
+      "Jaga kebersihan area bawah tajuk dari gulma dan serasah daun.",
+      "Terapkan pemupukan berimbang dan penyiraman teratur sesuai musim."
+    ]
+  },
+  {
+    "label": "Leaf Curl Virus",
+    "dataset_key": "Leaf_curl_virus",
+    "name_id": "Virus Keriting Daun",
+    "scientific_name": "Infeksi virus / stres kompleks vektor serangga",
+    "is_healthy": false,
+    "severity": "high",
+    "severity_label": "Tinggi",
+    "accent_hex": "#E65100",
+    "bg_hex": "#FFF3E0",
+    "summary": "Daun muda tumbuh melengkung, keriting, menebal, atau belang kekuningan akibat infeksi virus yang umumnya ditularkan serangga vektor.",
+    "symptoms": [
+      "Daun muda mengeriting ke atas atau ke bawah, berukuran lebih kecil dan kaku.",
+      "Tulang daun dapat menonjol, warna belang hijau-kuning (mosaik) atau menguning pucat.",
+      "Pertumbuhan tunas melambat dan jarak antar ruas memendek (kerdil)."
+    ],
+    "causes": [
+      "Penularan virus melalui serangga vektor seperti kutu daun (aphids), kutu kebul (whitefly), atau psyllid jeruk.",
+      "Penggunaan mata tempel atau bibit yang sudah terinfeksi dari indukan sakit.",
+      "Peralatan okulasi/pangkas yang tidak dibersihkan."
+    ],
+    "organic_treatment": [
+      "Virus tidak dapat disembuhkan secara langsung. Pangkas dan musnahkan bagian tanaman yang terinfeksi berat bila masih lokal.",
+      "Pasang perangkap likat kuning (yellow sticky trap) untuk menekan populasi kutu daun dan kutu kebul.",
+      "Semprotkan minyak nimba (neem oil) atau sabun insektisida lembut untuk mengendalikan serangga pembawa virus di bagian bawah daun.",
+      "Jaga nutrisi dan kebugaran pohon agar daya tahan tanaman tetap baik."
+    ],
+    "chemical_treatment": [
+      "Jika populasi serangga vektor sangat tinggi, gunakan insektisida selektif sesuai rekomendasi PPL setempat untuk memutus rantai penularan.",
+      "Rotasi bahan aktif insektisida agar hama tidak menjadi kebal."
+    ],
+    "prevention": [
+      "Wajib gunakan bibit bebas virus dan bersertifikat.",
+      "Lakukan monitoring rutin terhadap kutu daun, kutu kebul, dan psyllid pada pucuk muda.",
+      "Bersihkan gulma inang di sekitar kebun jeruk."
+    ]
+  },
+  {
+    "label": "Sooty Mould",
+    "dataset_key": "Sooty_mould",
+    "name_id": "Embun Jelaga",
+    "scientific_name": "Capnodium spp. (jamur saprofit pada embun madu)",
+    "is_healthy": false,
+    "severity": "medium",
+    "severity_label": "Sedang",
+    "accent_hex": "#37474F",
+    "bg_hex": "#ECEFF1",
+    "summary": "Lapisan serbuk hitam seperti jelaga arang di permukaan daun yang tumbuh pada cairan manis (embun madu) sisa hama penghisap.",
+    "symptoms": [
+      "Permukaan atas daun tertutup lapisan hitam seperti debu atau jelaga.",
+      "Lapisan hitam biasanya dapat dikelupas atau dilap perlahan dengan jari/kain basah, dan jaringan daun di bawahnya masih hijau.",
+      "Fotosintesis terganggu sehingga pertumbuhan dan kualitas buah ikut menurun.",
+      "Sering disertai keberadaan semut, kutu dompolan, kutu perisai, kutu kebul, atau kutu daun."
+    ],
+    "causes": [
+      "Hama penghisap (kutu putih, kutu perisai, kutu daun, kutu kebul) mengeluarkan embun madu lengket.",
+      "Jamur embun jelaga tumbuh subur di atas embun madu tersebut.",
+      "Semut melindungi hama penghisap dari predator alami."
+    ],
+    "organic_treatment": [
+      "Kendalikan terlebih dahulu hama penghisap sebagai sumber embun madu.",
+      "Untuk tanaman skala kecil, lap daun berlapis jelaga menggunakan air hangat dicampur sedikit sabun lembut/sabun kalium.",
+      "Semprotkan larutan minyak nimba (neem oil) atau minyak hortikultura (horticultural oil) secara merata pada permukaan atas dan bawah daun.",
+      "Kendalikan jalur semut pada batang pohon agar musuh alami (kepik, laba-laba) dapat memangsa kutu."
+    ],
+    "chemical_treatment": [
+      "Jika serangan kutu sangat parah, gunakan insektisida sistemik/kontak ramah lingkungan sesuai dosis label setelah berkonsultasi dengan PPL.",
+      "Setelah hama penghisap hilang, lapisan jelaga akan mengering dan rontok sendiri terbawa air hujan."
+    ],
+    "prevention": [
+      "Pangkas cabang yang terlalu rimbun untuk memperlancar aliran udara dan cahaya.",
+      "Rutin periksa bagian bawah daun dan ketiak ranting untuk mendeteksi kutu sejak dini.",
+      "Jaga keberadaan serangga predator alami di kebun."
+    ]
+  },
+  {
+    "label": "Spider Mites",
+    "dataset_key": "Spider_mites",
+    "name_id": "Tungau Laba-laba",
+    "scientific_name": "Tetranychus spp. / Panonychus citri",
+    "is_healthy": false,
+    "severity": "medium",
+    "severity_label": "Sedang",
+    "accent_hex": "#795548",
+    "bg_hex": "#EFEBE9",
+    "summary": "Serangan hama tungau berukuran sangat kecil yang menghisap cairan daun hingga berbintik pucat/kusam dan kadang berjaring halus.",
+    "symptoms": [
+      "Muncul bintik-bintik kecil kuning pucat atau keperakan (stippling) di permukaan atas daun.",
+      "Daun tampak kusam, keperunggu-perungguan (bronzing), atau mengering bila populasi tinggi.",
+      "Terlihat jaring sangat halus di sisi bawah daun atau di antara tangkai daun.",
+      "Tungau sangat kecil berwarna merah atau kehijauan bergerak lambat di bawah daun (lebih jelas dengan kaca pembesar)."
+    ],
+    "causes": [
+      "Cuaca panas, kering, dan berdebu sangat mendukung ledakan populasi tungau.",
+      "Penggunaan insektisida spektrum luas berlebihan yang membunuh predator alami tungau."
+    ],
+    "organic_treatment": [
+      "Semprotkan air bersih bertekanan sedang ke sisi bawah daun pada pagi hari untuk merontokkan tungau dan debu.",
+      "Aplikasikan minyak nimba (neem oil) atau sabun insektisida organik, pastikan membasahi sisi bawah daun.",
+      "Gunakan belerang basah (wettable sulfur) sesuai petunjuk label pada suhu udara sejuk (hindari saat terik matahari di atas 32°C)."
+    ],
+    "chemical_treatment": [
+      "Pada populasi berat, gunakan akarisida/mitisida spesifik (bukan insektisida biasa) dengan rotasi bahan aktif sesuai dosis anjuran label.",
+      "Ulangi aplikasi sesuai interval siklus telur tungau (biasanya 5–7 hari) sesuai petunjuk produk."
+    ],
+    "prevention": [
+      "Jaga kelembapan kebun dan kurangi debu di sekitar daun selama musim kemarau.",
+      "Hindari penyemprotan insektisida kimia secara sembarangan agar tungau predator alami tetap hidup.",
+      "Periksa sisi bawah daun secara rutin terutama saat cuaca panas kering."
+    ]
+  }
+]
