@@ -21,10 +21,9 @@ from onnxruntime.quantization import QuantType, quantize_dynamic
 from PIL import Image
 
 MODEL_ID = "hf-hub:ixrbhii/citrus-disease-convnext"
-OUT_DIR = Path("/home/antigravity/jeruk_scan/assets/models")
-SCRATCH_DIR = Path(
-    "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/a6dd61fb-cade-4c15-aa75-a16eec9873f6/scratch/model_export"
-)
+REPO_ROOT = Path(__file__).resolve().parent.parent
+OUT_DIR = REPO_ROOT / "assets" / "models"
+SCRATCH_DIR = Path(os.environ.get("EXPORT_WORK_DIR", str(REPO_ROOT / ".export_tmp")))
 
 
 def softmax(logits: np.ndarray) -> np.ndarray:

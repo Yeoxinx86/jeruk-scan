@@ -51,3 +51,4 @@ app.*.map.json
 assets/models/*.onnx
 *.apk
 *.apk.sha1
+.export_tmp/
